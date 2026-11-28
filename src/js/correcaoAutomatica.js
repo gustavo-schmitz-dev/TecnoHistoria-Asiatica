@@ -9,3 +9,8 @@ document.addEventListener("DOMContentLoaded", () => {
         }
     });
 });
+
+/*
+  O uso da .atual estava em conflito com a ScrollReveal,
+  esse script faz a adição da .atual em cada página para garantir seu funcionamento
+*/
