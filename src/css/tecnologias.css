@@ -9,18 +9,19 @@ html {
   box-sizing: inherit;
 }
 
-/* === Banner === */
 .banner {
   background-color: #0A1C33; 
   color: #DFE7F2; 
   text-align: center;
   padding: 3rem 1.5rem;
 }
-.banner img{
+
+.banner img {
   width: 8rem;
 }
-header img{
-    width: 4vw;
+
+header img {
+  width: 4vw;
 }
 
 .banner h2 {
@@ -35,8 +36,6 @@ header img{
   margin: 0 auto;
   color: #DFE7F2; 
 }
-
-/* === Invenções === */
 
 section.invencoes {
   text-align: center;
@@ -86,9 +85,11 @@ section.invencoes ul li h3 {
 section.invencoes ul li.orange {
   border-color: #2B6CB0;
 }
+
 section.invencoes ul li.orange h3 {
   color: #2B6CB0;
 }
+
 section.invencoes ul li.orange .impacto {
   background-color: #488acf93; 
 }
@@ -96,9 +97,11 @@ section.invencoes ul li.orange .impacto {
 section.invencoes ul li.blue {
   border-color: #2B6CB0;
 }
+
 section.invencoes ul li.blue h3 {
   color: #2B6CB0;
 }
+
 section.invencoes ul li.blue .impacto {
   background-color: #488acf93; 
 }
@@ -106,9 +109,11 @@ section.invencoes ul li.blue .impacto {
 section.invencoes ul li.purple {
   border-color: #2B6CB0; 
 }
+
 section.invencoes ul li.purple h3 {
   color: #2B6CB0;
 }
+
 section.invencoes ul li.purple .impacto {
   background-color: #488acf93; 
 }
@@ -116,20 +121,25 @@ section.invencoes ul li.purple .impacto {
 section.invencoes ul li.green {
   border-color: #2B6CB0; 
 }
+
 section.invencoes ul li.green h3 {
   color: #2B6CB0;
 }
+
 section.invencoes ul li.green .impacto {
   background-color: #488acf93; 
 }
 
 section.invencoes ul li .blocos {
+  list-style: none;
+  padding: 0;
   display: flex;
   gap: 1rem;
   margin: 1.5rem 0;
 }
 
-section.invencoes ul li .blocos div {
+section.invencoes ul li .blocos li {
+  border: none;
   flex: 1;
   background-color: #DFE7F2;
   padding: 1rem;
@@ -159,11 +169,10 @@ section.invencoes ul li .impacto h4 {
   letter-spacing: 1px;
   margin-bottom: 0.25rem;
 }
-.impa{
+
+.impa {
   font-weight: bold;
 }
-
-/* === Curiosidades === */
 
 section.curiosidades {
   text-align: center;
@@ -200,12 +209,13 @@ section.curiosidades ul li {
   align-items: center;
   gap: 1rem;
   text-align: left;
-  transition: translate 0.3s ease,scale 0.3s ease, box-shadow 0.3s ease;
+  transition: translate 0.3s ease, scale 0.3s ease, box-shadow 0.3s ease;
 }
-section.curiosidades ul li:hover{
-    translate: 0 -2px;
-    scale: 1.02;
-    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.438);
+
+section.curiosidades ul li:hover {
+  translate: 0 -2px;
+  scale: 1.02;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.438);
 }
 
 section.curiosidades ul li img {
@@ -214,10 +224,7 @@ section.curiosidades ul li img {
   flex-shrink: 0;
 }
 
-
-
 @media only screen and (min-width: 768px) {
-  
   .banner {
     padding: 4rem 2rem;
   }
@@ -246,7 +253,6 @@ section.curiosidades ul li img {
 }
 
 @media only screen and (min-width: 1024px) {
-  
   .banner {
     padding: 6rem 2rem;
   }
@@ -268,17 +274,18 @@ section.curiosidades ul li img {
     max-width: 1200px;
   }
 }
+
 body {
-    opacity: 0;
-    animation: fadeIn 0.5s ease-in-out forwards;
+  opacity: 0;
+  animation: fadeIn 0.5s ease-in-out forwards;
 }
 
 @keyframes fadeIn {
-    from { opacity: 0; }
-    to { opacity: 1; }
+  from { opacity: 0; }
+  to { opacity: 1; }
 }
 
 body.fade-out {
-    opacity: 0 !important;
-    transition: opacity 0.4s ease-in-out !important;
+  opacity: 0 !important;
+  transition: opacity 0.4s ease-in-out !important;
 }
