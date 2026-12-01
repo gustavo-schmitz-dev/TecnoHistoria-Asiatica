@@ -113,8 +113,8 @@ nav ul li a:hover, nav ul li a.atual {
     align-items: center;
 }
 
-.rota-seda-secao h2 {
-    font-size: 1.6rem;
+.rota-seda-secao h1 {
+    font-size: 1.8rem;
     font-weight: bold;
 }
 
@@ -172,8 +172,8 @@ nav ul li a:hover, nav ul li a.atual {
 .texto-rota {
     padding: 0 3rem 3rem 3rem;
     text-align: center;
-    color: #4B5563;
-    font-size: 1rem;
+    color: #383e46;
+    font-size: 1.2rem;
 }
 
 .produtos-secao {
@@ -220,7 +220,7 @@ nav ul li a:hover, nav ul li a.atual {
 
 .card-produto .icon { font-size: 2rem; margin-bottom: 1rem; }
 .card-produto h3 { font-size: 1.3rem; margin-bottom: 0.5rem; }
-.card-produto .desc { font-size: 0.9rem; color: #6B7280; margin-bottom: 1rem; min-height: 45px;}
+.card-produto .desc { font-size: 1rem; color: #6B7280; margin-bottom: 1rem; min-height: 45px;}
 .card-produto p.origem, .card-produto p.impacto { font-size: 0.8rem; color: #4B5563; margin-bottom: 0.2rem; }
 
 .cor-seda, .cor-cha, .cor-especiaria, .cor-porcelana, .cor-pedras, .cor-papel { color: #2b6cb0; }
