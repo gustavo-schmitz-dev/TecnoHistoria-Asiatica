@@ -295,34 +295,6 @@ nav ul li a:hover, nav ul li a.atual {
 }
 
 .box-impacto p { font-weight: 600; }
-
-/* === RODAPÉ (FOOTER) === */
-footer {
-    background-color: #111827;
-    color: #9CA3AF;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 3rem 5%;
-    font-size: 0.9rem;
-}
-
-.footer-left {
-    display: flex;
-    align-items: center;
-    gap: 15px;
-}
-
-.footer-left strong {
-    color: #FFFFFF;
-    display: block;
-    margin-bottom: 0.2rem;
-}
-
-.footer-right {
-    text-align: right;
-}
-
 /* === MEDIA QUERIES (RESPONSIVIDADE) === */
 @media (max-width: 992px) {
     .grid-produtos { grid-template-columns: repeat(2, 1fr); }
