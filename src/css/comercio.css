@@ -220,10 +220,12 @@ nav ul li a:hover, nav ul li a.atual {
 
 .card-produto .icon { font-size: 2rem; margin-bottom: 1rem; }
 .card-produto h3 { font-size: 1.3rem; margin-bottom: 0.5rem; }
-.card-produto .desc { font-size: 0.9rem; color: #6B7280; margin-bottom: 1rem; min-height: 45px;}
+.card-produto .desc { font-size: 1rem; color: #6B7280; margin-bottom: 1rem; min-height: 45px;}
 .card-produto p.origem, .card-produto p.impacto { font-size: 0.8rem; color: #4B5563; margin-bottom: 0.2rem; }
 
-.cor-seda, .cor-cha, .cor-especiaria, .cor-porcelana, .cor-pedras, .cor-papel { color: #2b6cb0; }
+.cor-seda, .cor-cha, .cor-especiaria, .cor-porcelana, .cor-pedras, .cor-papel { 
+    color: #2b6cb0; 
+}
 
 /* === GRÁFICO === */
 .grafico-secao {
@@ -302,7 +304,6 @@ nav ul li a:hover, nav ul li a.atual {
 }
 
 @media (max-width: 768px) {
-    header { flex-direction: column; gap: 1rem; text-align: center; }
     nav ul { flex-wrap: wrap; justify-content: center; }
     
     .hero-comercio h1 { font-size: 2.2rem; }
@@ -317,8 +318,14 @@ nav ul li a:hover, nav ul li a.atual {
         background-size: cover;
         padding: 4rem 1rem;
     }
-    
-    footer { flex-direction: column; text-align: center; gap: 2rem; }
-    .footer-left { flex-direction: column; text-align: center; }
-    .footer-right { text-align: center; }
+
+    .cor-seda, .cor-cha, .cor-especiaria, .cor-porcelana, .cor-pedras, .cor-papel { 
+    color: #2b6cb0; 
+    font-size: 1.6rem !important;
+    font-weight: 600;
+}
+
+.card-produto .desc { font-size: 1.2rem; color: #6B7280; margin-bottom: 1.15rem; min-height: 45px;}
+.card-produto p.origem, .card-produto p.impacto { font-size: 1rem; color: #4B5563; margin-bottom: 0.2rem; }
+
 }
