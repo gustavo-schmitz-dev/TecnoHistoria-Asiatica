@@ -76,7 +76,7 @@ header img{
 .subtitulo {
     color: #6B7280;
     margin-bottom: 2.5rem;
-    font-size: 0.95rem;
+    font-size: 1rem;
 }
 
 .grid-superlativos {
@@ -116,7 +116,7 @@ header img{
 
 .card-stat p {
     color: #6B7280;
-    font-size: 0.85rem;
+    font-size: 0.95rem;
 }
 
 /* =========================================
@@ -157,7 +157,6 @@ header img{
    box-shadow: 0 8px 20px rgba(102, 88, 6, 0.623);
 }
 
-/* Bordas superiores e pontos decorativos */
 
 .card-title {
     display: flex;
@@ -177,12 +176,8 @@ header img{
     height: 12px;
     border-radius: 50%;
     display: inline-block;
+    background-color: #C49B3A; 
 }
-
-.dot.red { background-color: #C49B3A; }
-.dot.orange { background-color: #C49B3A; }
-.dot.pink { background-color: #C49B3A; }
-.dot.blue { background-color: #C49B3A; }
 
 .info-group {
     margin-bottom: 1.2rem;
@@ -190,19 +185,19 @@ header img{
 
 .info-group .label {
     display: block;
-    font-size: 0.8rem;
-    color: #9CA3AF;
+    font-size: 0.95rem;
+    color: #8c9096;
     margin-bottom: 0.1rem;
 }
 
 .info-group p {
-    font-size: 0.95rem;
+    font-size: 1rem;
     color: #374151;
     font-weight: 500;
 }
 
 .info-group p.destaque {
-    font-size: 1.1rem;
+    font-size: 1.2rem;
     font-weight: 700;
     color: #111827;
 }
@@ -308,7 +303,7 @@ header img{
 }
 
 @media (max-width: 768px) {
-    .hero-conhecendo h1 { font-size: 2.2rem; }
+    .hero-conhecendo h2 { font-size: 2.2rem; }
     .grid-superlativos { grid-template-columns: 1fr; }
     .grid-civilizacoes { grid-template-columns: 1fr; }
 
